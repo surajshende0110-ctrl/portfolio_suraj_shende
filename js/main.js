@@ -254,89 +254,60 @@ document.addEventListener('DOMContentLoaded', () => {
     ssc: {
       status: 'Completed',
       title: 'SSC (10th Board)',
-      school: 'ZP School, Wadki',
+      school: 'ZP School, Dhanora',
       years: '2022',
-      score: 'Score: 86.80%',
-      desc: 'Scored 86.80% in the 10th SSC Board Examination.',
-      photos: [
-        'assets/ssc-score.svg'
-      ]
+      score: 'Score: 90.40%',
+      desc: 'Scored 90.40% in the 10th SSC Board Examination.',
+      photos: []
     },
     hsc: {
       status: 'Completed',
       title: 'HSC (12th Board)',
-      school: 'Shivshakti Junior College, Kalamb',
+      school: 'JSPM Junior College, Dhanora',
       years: '2024',
-      score: 'Score: 80.33%',
-      desc: 'Recognised for academic excellence in the HSC Board Examination, securing First Rank in my college and Second Rank in Kalamb Taluka with 80.33%. I was also honoured by my college for this achievement.',
-      photos: [
-        'assets/Achivements/HSC_1.jpg',
-        'assets/Achivements/HSC_2.webp',
-        'assets/Achivements/HSC_3.webp'
-      ],
-      achievements: [
-        'First Rank in college — HSC Board Examination (80.33%)',
-        'Second Rank in Kalamb Taluka',
-        'Honoured by college for academic excellence'
-      ]
+      score: 'Score: 55.33%',
+      desc: 'Scored 55.33% in the 10th SSC Board Examination.',
+      photos: []
+
     },
     graduation: {
       status: 'Overview',
       title: 'Graduation — B.Tech (Mechanical)',
       school: 'Tulsiramji Gaikwad Patil College of Engineering and Technology, Nagpur',
       years: '2024 – 2028',
-      desc: 'Pursuing B.Tech in Mechanical Engineering (2024–2028) while building strong skills in Data Analytics, Data Science, and Artificial Intelligence.',
-      photos: [
-        'assets/Achivements/GRAD_1.webp',
-        'assets/Achivements/GRAD_2.webp'
-      ]
+      desc: 'Pursuing B.Tech in Mechanical Engineering (2024–2028) while building strong skills in ',
+      photos: []
     },
     year1: {
       status: 'Completed',
       title: '1st Year — B.Tech (Mechanical)',
       school: 'Tulsiramji Gaikwad Patil College of Engineering and Technology, Nagpur',
       years: '2024 – 2025',
-      score: 'Sem 1: 9.71 • Sem 2: 9.86',
-      desc: 'Completed 1st Year of B.Tech in Mechanical Engineering as 1st Topper in both semesters.',
-      photos: [
-        'assets/Achivements/1STH SEM.webp',
-        'assets/Achivements/2ND SEM.jpg'
-      ],
-      achievements: [
-        '1st Semester — SGPA: 9.71 (1st Topper)',
-        '2nd Semester — SGPA: 9.86 (1st Topper)'
-      ]
+      score: 'Sem 1: 9.10 • Sem 2: 9.05',
+      desc: '',
+      photos: [],
+      achievements: []
+      
     },
     year2: {
       status: 'Completed',
       title: '2nd Year — B.Tech (Mechanical)',
       school: 'Tulsiramji Gaikwad Patil College of Engineering and Technology, Nagpur',
       years: '2025 – 2026',
-      score: 'Sem 3: 9.33 • Sem 4: 9.71',
-      desc: 'Completed 2nd Year of B.Tech in Mechanical Engineering as 1st Topper in both semesters.',
-      photos: [
-        'assets/Achivements/3RD SEM.jpg',
-        'assets/Achivements/4TH SEM.jpg'
-      ],
-      achievements: [
-        '3rd Semester — SGPA: 9.33 (1st Topper)',
-        '4th Semester — SGPA: 9.71 (1st Topper)'
-      ]
+      score: 'Sem 3: 8.83 • Sem 4: 9.33',
+      desc: '',
+      photos: [],
+      achievements: []
     },
     year3: {
       status: 'Pursuing',
       title: '3rd Year — B.Tech (Mechanical)',
       school: 'Tulsiramji Gaikwad Patil College of Engineering and Technology, Nagpur',
       years: '2026 – 2027 (Present)',
-      score: 'Sem 5: 9.71 • Pursuing',
-      desc: 'Completed 5th Semester as 1st Topper with 9.71 SGPA. Currently pursuing 3rd Year.',
-      photos: [
-        'assets/sem5-score.svg'
-      ],
-      achievements: [
-        '5th Semester — SGPA: 9.71 (1st Topper)',
-        '6th Semester — Pursuing'
-      ]
+      score: 'Sem 5: 9.05 • Sem 6: Pursuing',
+      desc: '',
+      photos: [],
+      achievements: []
     },
     year4: {
       status: 'Upcoming',
@@ -693,7 +664,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // 11. CONTACT: Frosted-Glass Gmail-Only Email Menu + Copy Toast
-  const PORTFOLIO_EMAIL = 'tripadward@gmail.com';
+  const PORTFOLIO_EMAIL = 'suarjshende0110@gmail.com';
   const emailMenu = document.getElementById('email-menu');
   const emailBackdrop = document.getElementById('email-menu-backdrop');
   const emailMenuClose = document.getElementById('email-menu-close');
