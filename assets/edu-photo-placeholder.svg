@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Education photo placeholder">
+  <rect width="640" height="360" fill="#F6F6F4" />
+  <rect x="20" y="20" width="600" height="320" fill="none" stroke="#E6E6E2" stroke-width="1.5" />
+  <line x1="20" y1="20" x2="620" y2="340" stroke="#E6E6E2" stroke-width="1" />
+  <line x1="620" y1="20" x2="20" y2="340" stroke="#E6E6E2" stroke-width="1" />
+  <rect x="210" y="148" width="220" height="64" fill="#FFFFFF" stroke="#E6E6E2" stroke-width="1" />
+  <text x="320" y="176" text-anchor="middle" font-family="monospace" font-size="14" letter-spacing="2" fill="#0B0B0B">[CAMPUS PHOTO]</text>
+  <text x="320" y="198" text-anchor="middle" font-family="monospace" font-size="11" letter-spacing="1.5" fill="#63635F">REPLACE IN STAGE 02</text>
+</svg>

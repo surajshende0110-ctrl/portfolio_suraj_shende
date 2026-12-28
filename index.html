@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Darshan Rupesh Tripadwar — Portfolio</title>
+  <meta name="description"
+    content="Personal portfolio of Darshan Rupesh Tripadwar — education roadmap, technical skills, data science &amp; AI projects, and contact details." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Darshan Rupesh Tripadwar — Portfolio" />
+  <meta property="og:description" content="Explore education roadmap, skills, projects, and contact information." />
+  <meta property="og:image" content="assets/project-1.webp" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <noscript>
+    <style>
+      [data-reveal],
+      .rm-node {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    </style>
+  </noscript>
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Centered Frosted Glass Navbar -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a href="#home" class="nav-link active" data-section="home" aria-current="true">Home</a>
+      <a href="#education" class="nav-link" data-section="education">Education</a>
+      <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+      <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+      <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to dark theme"
+        aria-pressed="false" title="Dark mode">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="5" />
+          <line x1="12" y1="1" x2="12" y2="3" />
+          <line x1="12" y1="21" x2="12" y2="23" />
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+          <line x1="1" y1="12" x2="3" y2="12" />
+          <line x1="21" y1="12" x2="23" y2="12" />
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content" class="single-page-main">
+    <!-- ==========================================================
+         01 / 05 — HOME (Strong Hierarchy + Scroll Canvas Slot)
+         ========================================================== -->
+    <section id="home" class="page-section home-section" aria-label="Home">
+      <div class="hero-broken-grid" aria-hidden="true"></div>
+      <div class="hero-logos-layer" aria-hidden="true">
+        <!--
+          Drop SVG files into assets/logos/ and uncomment/add slots here.
+          Each slot stays clear of text, photo, navbar, and buttons.
+        -->
+      </div>
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+
+            <h1 class="display-title hero-name" data-reveal data-delay="90">
+              <span class="thin-line">HELLO, I'M</span>
+              <span class="bold-line">DARSHAN<br />RUPESH<br />TRIPADIWAR.</span>
+            </h1>
+
+            <p class="hero-role" data-reveal data-delay="140">
+              Aspiring Data Professional &middot; Data Analytics &middot; Data Science &middot; AI
+            </p>
+
+            <p class="hero-desc" data-reveal data-delay="190">
+              I'm a Mechanical Engineering student passionate about Data Analytics, Data Science, and Artificial
+              Intelligence. I'm continuously learning, exploring real-world datasets, and building practical projects to
+              turn data into meaningful insights.
+            </p>
+
+            <div class="hero-domain-pills" data-reveal data-delay="215">
+              <div class="domain-journey">
+                <span class="journey-dot" aria-hidden="true"></span>
+                <span class="journey-step is-current">Exploring the World of Data, Science &amp; Artificial
+                  Intelligence</span>
+              </div>
+            </div>
+
+            <div class="hero-actions" data-reveal data-delay="240">
+              <a href="#projects" class="btn-primary">View Projects →</a>
+              <a href="#contact" class="btn-secondary">Contact</a>
+            </div>
+
+            <div class="hero-meta-strip" data-reveal data-delay="290">
+              <div class="hero-meta-item">
+                <span>Focus</span>
+                <strong>DATA &amp; AI</strong>
+              </div>
+              <div class="hero-meta-item">
+                <span>Location</span>
+                <strong>NAGPUR, INDIA</strong>
+              </div>
+              <div class="hero-meta-item">
+                <span>Availability</span>
+                <strong>REMOTE INTERNSHIPS</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Portrait Frame: shows static image until pose frames are added -->
+          <div class="hero-visual" data-reveal="scale" data-delay="160">
+            <div class="hero-visual-inner">
+              <div class="portrait-frame" aria-label="Portrait area ready for scroll-controlled frames">
+                <img class="portrait-fallback" src="assets/PASSPORT.jpeg" alt="Portrait of Darshan Rupesh Tripadwar" />
+                <canvas class="portrait-canvas" aria-hidden="true"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         02 / 05 — EDUCATION (Animated Inline SVG Zig-Zag Roadmap)
+         ========================================================== -->
+    <section id="education" class="page-section page-section-alt section-divider" aria-label="Education">
+      <div class="container">
+        <div class="page-header" data-reveal>
+          <h2 class="display-title">EDUCATION</h2>
+          <p class="page-subtitle">
+            Academic foundation from SSC and HSC board examinations to pursuing B.Tech in Mechanical Engineering.
+          </p>
+        </div>
+
+        <!-- Status Legend -->
+        <div class="roadmap-legend" aria-label="Roadmap status legend">
+          <span class="legend-item"><span class="legend-dot legend-completed"></span> Completed</span>
+          <span class="legend-item"><span class="legend-dot legend-pursuing"></span> Pursuing</span>
+          <span class="legend-item"><span class="legend-dot legend-upcoming"></span> Upcoming (Dashed)</span>
+        </div>
+
+        <!-- Desktop Inline SVG Zig-Zag Roadmap (>= 768px) -->
+        <div class="roadmap-desktop-wrap">
+          <svg class="roadmap-svg" viewBox="0 0 1000 520" role="img"
+            aria-label="Animated zig-zag education roadmap from SSC to Final Year">
+            <defs>
+              <linearGradient id="roadmapGradient" x1="100%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#5B21B6" />
+                <stop offset="55%" stop-color="#7C3AED" />
+                <stop offset="100%" stop-color="#C28A2E" />
+              </linearGradient>
+            </defs>
+            <!-- Base Grey Track (Solid path from SSC -> HSC -> Graduation -> 1st -> 2nd -> 3rd Year) -->
+            <path class="rm-track-bg"
+              d="M 860 76 L 180 76 Q 140 76 140 116 L 140 208 Q 140 248 180 248 L 820 248 Q 860 248 860 288 L 860 384 Q 860 424 820 424 L 320 424" />
+
+            <!-- Dashed Track (3rd Year Pursuing -> Final Year Upcoming) -->
+            <path class="rm-track-dashed" d="M 320 424 L 140 424" />
+
+            <!-- Animated Accent Progress Path (drawn via stroke-dashoffset) -->
+            <path id="roadmap-solid-path" class="rm-track-progress"
+              d="M 860 76 L 180 76 Q 140 76 140 116 L 140 208 Q 140 248 180 248 L 820 248 Q 860 248 860 288 L 860 384 Q 860 424 820 424 L 320 424" />
+
+            <!-- Glowing Leading Dot -->
+            <circle id="roadmap-leader-glow" class="rm-leader-glow" cx="860" cy="76" r="14" />
+            <circle id="roadmap-leader-dot" class="rm-leader-dot" cx="860" cy="76" r="5" />
+
+            <!-- Node 1: SSC (10th Board) — Top Right (Completed) -->
+            <g class="rm-node" data-edu-key="ssc" data-threshold="0.01" tabindex="0" role="button" aria-expanded="false"
+              aria-controls="roadmap-popover" aria-label="SSC 10th Board — Completed">
+              <circle class="rm-node-hit" cx="860" cy="76" r="36" />
+              <circle class="rm-dot-completed" cx="860" cy="76" r="18" />
+              <path class="rm-check" d="M 852 76 L 858 82 L 869 70" />
+              <text class="rm-label-title" x="860" y="34" text-anchor="middle">SSC (10th Board)</text>
+              <text class="rm-label-sub" x="860" y="114" text-anchor="middle">Completed • 2022</text>
+            </g>
+
+            <!-- Node 2: HSC (12th Board) — Middle Left (Completed) -->
+            <g class="rm-node" data-edu-key="hsc" data-threshold="0.33" tabindex="0" role="button" aria-expanded="false"
+              aria-controls="roadmap-popover" aria-label="HSC 12th Board — Completed">
+              <circle class="rm-node-hit" cx="140" cy="248" r="36" />
+              <circle class="rm-dot-completed" cx="140" cy="248" r="18" />
+              <path class="rm-check" d="M 132 248 L 138 254 L 149 242" />
+              <text class="rm-label-title" x="140" y="290" text-anchor="middle">HSC (12th Board)</text>
+              <text class="rm-label-sub" x="140" y="310" text-anchor="middle">Completed • 2024</text>
+            </g>
+
+            <!-- Node 3: Graduation — Bottom Right (Hub) -->
+            <g class="rm-node" data-edu-key="graduation" data-threshold="0.72" tabindex="0" role="button"
+              aria-expanded="false" aria-controls="roadmap-popover" aria-label="Graduation overview">
+              <circle class="rm-node-hit" cx="860" cy="424" r="36" />
+              <circle class="rm-dot-completed" cx="860" cy="424" r="18" />
+              <path class="rm-check" d="M 852 424 L 858 430 L 869 418" />
+              <text class="rm-label-title" x="860" y="468" text-anchor="middle">GRADUATION</text>
+              <text class="rm-label-sub" x="860" y="488" text-anchor="middle">B.Tech Mech • 2024–2028</text>
+            </g>
+
+            <!-- Node 4: 1st Year (Completed) -->
+            <g class="rm-node" data-edu-key="year1" data-threshold="0.80" tabindex="0" role="button"
+              aria-expanded="false" aria-controls="roadmap-popover" aria-label="Graduation 1st Year — Completed">
+              <circle class="rm-node-hit" cx="680" cy="424" r="32" />
+              <circle class="rm-dot-completed" cx="680" cy="424" r="15" />
+              <path class="rm-check" d="M 673 424 L 678 429 L 688 419" />
+              <text class="rm-label-title" x="680" y="390" text-anchor="middle" font-size="14">1st Year</text>
+              <text class="rm-label-sub" x="680" y="464" text-anchor="middle">Completed</text>
+            </g>
+
+            <!-- Node 5: 2nd Year (Completed) -->
+            <g class="rm-node" data-edu-key="year2" data-threshold="0.88" tabindex="0" role="button"
+              aria-expanded="false" aria-controls="roadmap-popover" aria-label="Graduation 2nd Year — Completed">
+              <circle class="rm-node-hit" cx="500" cy="424" r="32" />
+              <circle class="rm-dot-completed" cx="500" cy="424" r="15" />
+              <path class="rm-check" d="M 493 424 L 498 429 L 508 419" />
+              <text class="rm-label-title" x="500" y="390" text-anchor="middle" font-size="14">2nd Year</text>
+              <text class="rm-label-sub" x="500" y="464" text-anchor="middle">Completed</text>
+            </g>
+
+            <!-- Node 6: 3rd Year (Pursuing — Pulsing Accent Dot) -->
+            <g class="rm-node" data-edu-key="year3" data-threshold="0.96" tabindex="0" role="button"
+              aria-expanded="false" aria-controls="roadmap-popover" aria-label="Graduation 3rd Year — Pursuing">
+              <circle class="rm-node-hit" cx="320" cy="424" r="34" />
+              <circle class="rm-dot-pursuing-halo" cx="320" cy="424" r="22" />
+              <circle class="rm-dot-pursuing" cx="320" cy="424" r="15" />
+              <text class="rm-label-title" x="320" y="390" text-anchor="middle" font-size="14">3rd Year</text>
+              <text class="rm-label-sub" x="320" y="464" text-anchor="middle">Pursuing</text>
+            </g>
+
+            <!-- Node 7: Final Year (Upcoming — Hollow Dot + Dashed Line) -->
+            <g class="rm-node" data-edu-key="year4" data-threshold="0.98" tabindex="0" role="button"
+              aria-expanded="false" aria-controls="roadmap-popover" aria-label="Graduation Final Year — Upcoming">
+              <circle class="rm-node-hit" cx="140" cy="424" r="34" />
+              <circle class="rm-dot-upcoming" cx="140" cy="424" r="15" />
+              <text class="rm-label-title" x="140" y="390" text-anchor="middle" font-size="14">Final Year</text>
+              <text class="rm-label-sub" x="140" y="464" text-anchor="middle">Upcoming</text>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Mobile Vertical Timeline (< 768px) — Exact Same Order -->
+        <div class="roadmap-mobile-wrap" aria-label="Education timeline">
+          <button type="button" class="rm-mobile-item" data-edu-key="ssc" aria-expanded="false"
+            aria-controls="roadmap-popover">
+            <span class="rm-mobile-dot completed" aria-hidden="true">✓</span>
+            <span class="rm-mobile-status">Completed • 01</span>
+            <span class="rm-mobile-title">SSC (10th Board)</span>
+            <span class="rm-mobile-sub">ZP School, Wadki • 2022</span>
+          </button>
+
+          <button type="button" class="rm-mobile-item" data-edu-key="hsc" aria-expanded="false"
+            aria-controls="roadmap-popover">
+            <span class="rm-mobile-dot completed" aria-hidden="true">✓</span>
+            <span class="rm-mobile-status">Completed • 02</span>
+            <span class="rm-mobile-title">HSC (12th Board)</span>
+            <span class="rm-mobile-sub">Shivshakti Junior College, Kalamb • 2024</span>
+          </button>
+
+          <button type="button" class="rm-mobile-item" data-edu-key="graduation" aria-expanded="false"
+            aria-controls="roadmap-popover">
+            <span class="rm-mobile-dot completed" aria-hidden="true">✓</span>
+            <span class="rm-mobile-status">Overview • 03</span>
+            <span class="rm-mobile-title">Graduation</span>
+            <span class="rm-mobile-sub">Tulsiramji Gaikwad Patil College of Engineering and Technology, Nagpur •
+              2024–2028</span>
+          </button>
+
+          <button type="button" class="rm-mobile-item" data-edu-key="year1" aria-expanded="false"
+            aria-controls="roadmap-popover">
+            <span class="rm-mobile-dot completed" aria-hidden="true">✓</span>
+            <span class="rm-mobile-status">Completed</span>
+            <span class="rm-mobile-title">1st Year</span>
+            <span class="rm-mobile-sub">2024 – 2025 • Sem 1: 9.71, Sem 2: 9.86</span>
+          </button>
+
+          <button type="button" class="rm-mobile-item" data-edu-key="year2" aria-expanded="false"
+            aria-controls="roadmap-popover">
+            <span class="rm-mobile-dot completed" aria-hidden="true">✓</span>
+            <span class="rm-mobile-status">Completed</span>
+            <span class="rm-mobile-title">2nd Year</span>
+            <span class="rm-mobile-sub">2025 – 2026 • Sem 3: 9.33, Sem 4: 9.71</span>
+          </button>
+
+          <button type="button" class="rm-mobile-item" data-edu-key="year3" aria-expanded="false"
+            aria-controls="roadmap-popover">
+            <span class="rm-mobile-dot pursuing" aria-hidden="true"></span>
+            <span class="rm-mobile-status">Pursuing</span>
+            <span class="rm-mobile-title">3rd Year</span>
+            <span class="rm-mobile-sub">2026 – 2027 • Sem 5: 9.71 (Pursuing)</span>
+          </button>
+
+          <button type="button" class="rm-mobile-item" data-edu-key="year4" aria-expanded="false"
+            aria-controls="roadmap-popover">
+            <span class="rm-mobile-dot upcoming" aria-hidden="true"></span>
+            <span class="rm-mobile-status">Upcoming</span>
+            <span class="rm-mobile-title">Final Year</span>
+            <span class="rm-mobile-sub">2027 – 2028 (Upcoming)</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         03 / 05 — SKILLS (Scroll-Animated Strips + 5-Star Ratings)
+         ========================================================== -->
+    <section id="skills" class="page-section section-divider" aria-label="Skills">
+      <div class="container">
+        <div class="page-header" data-reveal>
+          <h2 class="display-title">SKILL</h2>
+          <p class="page-subtitle">
+            Tools, programming languages, and core capabilities I use across data analytics, data science, and AI.
+          </p>
+        </div>
+
+        <div class="skills-timeline" aria-label="Skills list">
+          <div class="skills-line-track" aria-hidden="true"></div>
+          <div class="skills-line-fill" aria-hidden="true"></div>
+          <div class="skills-line-arrow" aria-hidden="true"></div>
+
+          <div class="skill-strip-row">
+            <span class="skill-dot" aria-hidden="true"></span>
+            <div class="skill-strip">
+              <span class="skill-strip-name">Python</span>
+              <div class="skill-strip-stars" aria-label="2 out of 5 stars"><span class="star-filled">★</span><span
+                  class="star-filled">★</span><span class="star-empty">☆</span><span class="star-empty">☆</span><span
+                  class="star-empty">☆</span></div>
+              <div class="skill-strip-cert-slot">
+                <button type="button" class="skill-cert-pill" data-cert-title="Python Certificate"
+                  data-cert-issuer="Python"
+                  data-cert-src="assets/Certificates/Python Certificate.png">Certificate</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-strip-row">
+            <span class="skill-dot" aria-hidden="true"></span>
+            <div class="skill-strip">
+              <span class="skill-strip-name">SQL</span>
+              <div class="skill-strip-stars" aria-label="2 out of 5 stars"><span class="star-filled">★</span><span
+                  class="star-filled">★</span><span class="star-empty">☆</span><span class="star-empty">☆</span><span
+                  class="star-empty">☆</span></div>
+              <div class="skill-strip-cert-slot"></div>
+            </div>
+          </div>
+
+          <div class="skill-strip-row">
+            <span class="skill-dot" aria-hidden="true"></span>
+            <div class="skill-strip">
+              <span class="skill-strip-name">NumPy</span>
+              <div class="skill-strip-stars" aria-label="3 out of 5 stars"><span class="star-filled">★</span><span
+                  class="star-filled">★</span><span class="star-filled">★</span><span class="star-empty">☆</span><span
+                  class="star-empty">☆</span></div>
+              <div class="skill-strip-cert-slot"></div>
+            </div>
+          </div>
+
+          <div class="skill-strip-row">
+            <span class="skill-dot" aria-hidden="true"></span>
+            <div class="skill-strip">
+              <span class="skill-strip-name">Pandas</span>
+              <div class="skill-strip-stars" aria-label="4 out of 5 stars"><span class="star-filled">★</span><span
+                  class="star-filled">★</span><span class="star-filled">★</span><span class="star-filled">★</span><span
+                  class="star-empty">☆</span></div>
+              <div class="skill-strip-cert-slot"></div>
+            </div>
+          </div>
+
+          <div class="skill-strip-row">
+            <span class="skill-dot" aria-hidden="true"></span>
+            <div class="skill-strip">
+              <span class="skill-strip-name">Power BI</span>
+              <div class="skill-strip-stars" aria-label="3 out of 5 stars"><span class="star-filled">★</span><span
+                  class="star-filled">★</span><span class="star-filled">★</span><span class="star-empty">☆</span><span
+                  class="star-empty">☆</span></div>
+              <div class="skill-strip-cert-slot">
+                <button type="button" class="skill-cert-pill" data-cert-title="Power BI Certificate"
+                  data-cert-issuer="Power BI"
+                  data-cert-src="assets/Certificates/POWER BI CERTIFICATE.png">Certificate</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-strip-row">
+            <span class="skill-dot" aria-hidden="true"></span>
+            <div class="skill-strip">
+              <span class="skill-strip-name">Excel</span>
+              <div class="skill-strip-stars" aria-label="2 out of 5 stars"><span class="star-filled">★</span><span
+                  class="star-filled">★</span><span class="star-empty">☆</span><span class="star-empty">☆</span><span
+                  class="star-empty">☆</span></div>
+              <div class="skill-strip-cert-slot"></div>
+            </div>
+          </div>
+
+          <div class="skill-strip-row">
+            <span class="skill-dot" aria-hidden="true"></span>
+            <div class="skill-strip">
+              <span class="skill-strip-name">JupyterLab</span>
+              <div class="skill-strip-stars" aria-label="4 out of 5 stars"><span class="star-filled">★</span><span
+                  class="star-filled">★</span><span class="star-filled">★</span><span class="star-filled">★</span><span
+                  class="star-empty">☆</span></div>
+              <div class="skill-strip-cert-slot"></div>
+            </div>
+          </div>
+
+          <div class="skill-strip-row">
+            <span class="skill-dot" aria-hidden="true"></span>
+            <div class="skill-strip">
+              <span class="skill-strip-name">Git &amp; GitHub</span>
+              <div class="skill-strip-stars" aria-label="3 out of 5 stars"><span class="star-filled">★</span><span
+                  class="star-filled">★</span><span class="star-filled">★</span><span class="star-empty">☆</span><span
+                  class="star-empty">☆</span></div>
+              <div class="skill-strip-cert-slot"></div>
+            </div>
+          </div>
+
+          <div class="skill-strip-row">
+            <span class="skill-dot" aria-hidden="true"></span>
+            <div class="skill-strip">
+              <span class="skill-strip-name">Matplotlib</span>
+              <div class="skill-strip-stars" aria-label="1 out of 5 stars"><span class="star-filled">★</span><span
+                  class="star-empty">☆</span><span class="star-empty">☆</span><span class="star-empty">☆</span><span
+                  class="star-empty">☆</span></div>
+              <div class="skill-strip-cert-slot"></div>
+            </div>
+          </div>
+
+          <div class="skill-strip-row">
+            <span class="skill-dot" aria-hidden="true"></span>
+            <div class="skill-strip">
+              <span class="skill-strip-name">Seaborn</span>
+              <div class="skill-strip-stars" aria-label="1 out of 5 stars"><span class="star-filled">★</span><span
+                  class="star-empty">☆</span><span class="star-empty">☆</span><span class="star-empty">☆</span><span
+                  class="star-empty">☆</span></div>
+              <div class="skill-strip-cert-slot"></div>
+            </div>
+          </div>
+
+          <div class="skill-strip-row">
+            <span class="skill-dot" aria-hidden="true"></span>
+            <div class="skill-strip">
+              <span class="skill-strip-name">AI Tools</span>
+              <div class="skill-strip-stars" aria-label="3 out of 5 stars"><span class="star-filled">★</span><span
+                  class="star-filled">★</span><span class="star-filled">★</span><span class="star-empty">☆</span><span
+                  class="star-empty">☆</span></div>
+              <div class="skill-strip-cert-slot">
+                <button type="button" class="skill-cert-pill" data-cert-title="AI Tools Certificate"
+                  data-cert-issuer="AI Tools" data-cert-src="assets/Certificates/AI Tool.png">Certificate</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         04 / 05 — PROJECTS (WebP Media, Tools, GitHub Link)
+         ========================================================== -->
+    <section id="projects" class="page-section page-section-alt section-divider" aria-label="Projects">
+      <div class="container">
+        <div class="page-header" data-reveal>
+          <h2 class="display-title">PROJECTS</h2>
+          <p class="page-subtitle">
+            Selected work spanning data analytics, machine learning, and web development—built to turn ideas and
+            datasets into practical results.
+          </p>
+        </div>
+
+        <!-- <div class="project-filters" role="tablist" aria-label="Filter projects by category" data-reveal>
+          <button class="filter-btn active" role="tab" aria-selected="true" data-filter="all" type="button">All
+            (03)</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="data-science" type="button">Data
+            Science</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="ai-ml" type="button">AI / ML</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="web" type="button">Web</button>
+        </div> -->
+
+        <div class="projects-grid">
+          <!-- Project 01
+          <article class="project-card" data-category="data-science" data-reveal data-delay="60">
+            <div class="project-image-wrap">
+              <img src="assets/project-1.webp" alt="Data science analytics project preview" loading="lazy"
+                decoding="async" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>P-01</span>
+                <span>Data Science</span>
+              </div>
+              <h3 class="project-title">[PROJECT_01_TITLE]</h3>
+              <p class="project-desc">
+                [PROJECT_01_DESCRIPTION — Describe the problem solved, dataset analyzed, and key insight or outcome
+                achieved.]
+              </p>
+              <div class="project-tags" aria-label="Tools and skills used">
+                <span class="project-tag">Python</span>
+                <span class="project-tag">Pandas</span>
+                <span class="project-tag">SQL</span>
+              </div>
+              <div class="project-actions">
+                <a href="#" class="btn-primary btn-sm btn-full"
+                  aria-label="GitHub repository placeholder for Project 01">View on GitHub ↗</a>
+              </div>
+            </div>
+          </article> -->
+
+          <!-- Project 02 -->
+          <!-- <article class="project-card" data-category="ai-ml" data-reveal data-delay="120">
+            <div class="project-image-wrap">
+              <img src="assets/project-2.webp" alt="Machine learning and AI project preview" loading="lazy"
+                decoding="async" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>P-02</span>
+                <span>AI / ML</span>
+              </div>
+              <h3 class="project-title">[PROJECT_02_TITLE]</h3>
+              <p class="project-desc">
+                [PROJECT_02_DESCRIPTION — Summarize the model pipeline, evaluation metric, and practical application.]
+              </p>
+              <div class="project-tags" aria-label="Tools and skills used">
+                <span class="project-tag">Scikit-learn</span>
+                <span class="project-tag">NumPy</span>
+                <span class="project-tag">Matplotlib</span>
+              </div>
+              <div class="project-actions">
+                <a href="#" class="btn-primary btn-sm btn-full"
+                  aria-label="GitHub repository placeholder for Project 02">View on GitHub ↗</a>
+              </div>
+            </div>
+          </article> -->
+
+          <!-- Project 03 -->
+          <!-- <article class="project-card" data-category="web" data-reveal data-delay="180">
+            <div class="project-image-wrap">
+              <img src="assets/project-3.webp" alt="Web design and engineering project preview" loading="lazy"
+                decoding="async" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>P-03</span>
+                <span>Web</span>
+              </div>
+              <h3 class="project-title">[PROJECT_03_TITLE]</h3>
+              <p class="project-desc">
+                [PROJECT_03_DESCRIPTION — Outline the web interface architecture, responsive behavior, and key
+                interactions built.]
+              </p>
+              <div class="project-tags" aria-label="Tools and skills used">
+                <span class="project-tag">HTML5</span>
+                <span class="project-tag">CSS3</span>
+                <span class="project-tag">JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <a href="#" class="btn-primary btn-sm btn-full"
+                  aria-label="GitHub repository placeholder for Project 03">View on GitHub ↗</a>
+              </div>
+            </div>
+          </article> -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         05 / 05 — CONTACT (Compact Card + Icon Buttons)
+         ========================================================== -->
+    <section id="contact" class="page-section contact-section section-divider" aria-label="Contact">
+      <div class="container">
+        <div class="contact-card" data-reveal>
+          <div class="contact-card-info">
+            <h2 class="contact-card-title">Contact</h2>
+            <p class="contact-card-subtitle">Open for internships, collaborations, and conversations.</p>
+            <div class="contact-phone-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <a href="tel:7769983767" class="contact-phone-value">7769983767</a>
+              <button type="button" class="contact-action-btn" data-copy="7769983767">Copy</button>
+            </div>
+          </div>
+
+          <div class="contact-icon-actions" aria-label="Social and email links">
+            <button type="button" class="contact-icon-btn" data-email-trigger aria-expanded="false"
+              aria-controls="email-menu" aria-label="Email options for tripadward@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              <span>Email</span>
+            </button>
+
+            <a href="https://www.linkedin.com/in/darshan-tripadwar-6b0610328?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android"
+              target="_blank" rel="noopener noreferrer" class="contact-icon-btn" aria-label="Visit LinkedIn profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <a href="https://github.com/Dev-darshan24" target="_blank" rel="noopener noreferrer"
+              class="contact-icon-btn" aria-label="Visit GitHub profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="series-footer">
+    <div class="container series-footer-inner">
+      <div class="series-step">Darshan Rupesh Tripadwar © <span data-year></span></div>
+      <div class="series-nav-links">
+        <a href="#home" class="series-link">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Education Roadmap Frosted Glass Popover -->
+  <div id="roadmap-popover" class="roadmap-popover" role="dialog" aria-hidden="true" aria-labelledby="rm-pop-title">
+    <div class="rm-pop-media">
+      <img id="rm-pop-img" src="assets/edu-photo-placeholder.svg" alt="Campus photo placeholder" />
+    </div>
+    <div class="rm-pop-body">
+      <div class="rm-pop-top">
+        <span id="rm-pop-status" class="rm-pop-status">Status</span>
+        <button id="rm-pop-close" class="rm-pop-close" type="button" aria-label="Close details">×</button>
+      </div>
+      <h3 id="rm-pop-title" class="rm-pop-title">Stage Title</h3>
+      <p id="rm-pop-school" class="rm-pop-school">[INSTITUTION_NAME]</p>
+      <div class="rm-pop-meta">
+        <span id="rm-pop-years">[YEARS]</span>
+        <span id="rm-pop-score">[SCORE]</span>
+      </div>
+      <p id="rm-pop-desc" class="rm-pop-desc">[DESCRIPTION]</p>
+    </div>
+  </div>
+
+  <!-- Shared Skill Certificate Frosted Glass Modal -->
+  <div id="cert-modal" class="cert-modal" role="dialog" aria-modal="true" aria-hidden="true"
+    aria-labelledby="cert-modal-title">
+    <div class="cert-modal-dialog">
+      <div class="cert-modal-head">
+        <div>
+          <h3 id="cert-modal-title" class="cert-modal-title">[CERTIFICATE_TITLE]</h3>
+          <p id="cert-modal-sub" class="cert-modal-sub">[ISSUER • YEAR]</p>
+        </div>
+        <button id="cert-modal-close" class="cert-modal-close" type="button"
+          aria-label="Close certificate preview">×</button>
+      </div>
+      <div class="cert-modal-img-wrap">
+        <img id="cert-modal-img" src="assets/certificate-placeholder.svg" alt="Certificate preview placeholder" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Frosted-Glass Gmail-Only Email Menu (Bottom Sheet < 600px) -->
+  <div id="email-menu-backdrop" class="email-menu-backdrop" aria-hidden="true"></div>
+  <div id="email-menu" class="email-menu" role="dialog" aria-modal="true" aria-hidden="true"
+    aria-labelledby="email-menu-title">
+    <div class="email-menu-head">
+      <div>
+        <h3 id="email-menu-title" class="email-menu-title">Email</h3>
+        <p class="email-menu-address">tripadward@gmail.com</p>
+      </div>
+      <button id="email-menu-close" class="cert-modal-close" type="button" aria-label="Close email menu">×</button>
+    </div>
+    <div class="email-menu-actions">
+      <button type="button" id="email-copy-btn" class="btn-secondary btn-full">Copy email</button>
+      <a id="email-gmail-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary btn-full">Send with
+        Gmail</a>
+      <p class="email-menu-note">You can choose or switch your Google account in the next step.</p>
+    </div>
+    <div id="email-copy-fallback" class="email-copy-fallback" hidden>
+      <span class="email-fallback-label">Copy manually:</span>
+      <input type="text" readonly value="tripadward@gmail.com" aria-label="Email address" />
+    </div>
+  </div>
+
+  <!-- Accessible Copy Toast -->
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
