@@ -275,7 +275,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Graduation — B.Tech (Mechanical)',
       school: 'Tulsiramji Gaikwad Patil College of Engineering and Technology, Nagpur',
       years: '2024 – 2028',
-      desc: 'Pursuing B.Tech in Mechanical Engineering (2024–2028) while building strong skills in ',
+      desc: 'Pursuing B.Tech in Mechanical Engineering (2024–2028) while building strong skills in Mechanical Design, CAD Modelling, and Product Development.',
       photos: []
     },
     year1: {
